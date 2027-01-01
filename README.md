@@ -142,3 +142,9 @@ curl -X POST http://localhost:3000/fcm/send \
 2. 请勿将本项目用于大规模恶意抓取、绕过厂商风控或任何违反相关服务条款（ToS）的商业行为。
 3. 使用公共 ntfy 节点（ntfy.sh）时，请注意数据隐私。生产环境请务必使用 Docker 自建 ntfy 实例并开启 auth-default-access: deny-all。
 4. 本项目采用 MIT 协议开源，作者不对因使用本代码导致的任何数据丢失、封号或法律纠纷承担责任。
+
+## 致谢名单
+
+非常感谢以下人员对该项目的开发提供的支持:
+DeepSeek
+Qwen
