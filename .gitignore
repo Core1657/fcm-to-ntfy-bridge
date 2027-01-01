@@ -1,0 +1,31 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Env / Secrets
+.env
+*.env.local
+*.pem
+*.key
+
+# Logs
+*.log
+
+# Build
+dist/
+build/
+out/
+.gradle/
+*.apk
+*.aab
+
+# IDE
+.idea/
+.vscode/
+local.properties
+
+# OS
+.DS_Store
+Thumbs.db
