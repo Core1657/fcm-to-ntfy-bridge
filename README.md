@@ -1,4 +1,4 @@
-# fcm-to-ntfy-bridge# 
+# fcm-to-ntfy-bridge#
 **FCM-to-ntfy Bridge** 是一个轻量级、可自托管的协议转换网关。它旨在拦截并解析标准的 Firebase Cloud Messaging (FCM) Legacy HTTP API 请求，并将其无缝转换为 [ntfy](https://ntfy.sh/) 推送消息。
 
 本项目专为“去 Google 化”的 Android 环境（如类原生 ROM、MicroG 替代方案、LSPosed 模块）设计，帮助开发者在不依赖 Google 私有服务器的前提下，实现低功耗、高可达性的统一推送网关。
