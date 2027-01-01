@@ -1,0 +1,14 @@
+version: '3.8'
+services:
+  fcm-ntfy-bridge:
+    image: node:18-alpine
+    working_dir: /app
+    volumes:
+      - ./server:/app
+    ports:
+      - "3000:3000"
+    environment:
+      - NTFY_BASE_URL=https://ntfy.sh
+      - NTFY_TOKEN=
+      - PORT=3000
+    command: sh -c "npm install && node src/index.js"
