@@ -1,6 +1,6 @@
 # fcm-to-ntfy-bridge 
 
-## 免责声明
+## 商标声明
 
 本项目与Google llc无关联，未获得其许可。"FCM"仅用于描述所兼容的公开消息格式。
 **FCM-to-ntfy Bridge** 是一个轻量级、可自托管的协议转换网关。它旨在拦截并解析某公开标准的Legacy HTTP API 请求，并将其无缝转换为 [ntfy](https://ntfy.sh/) 推送消息。
