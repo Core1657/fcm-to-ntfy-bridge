@@ -1,7 +1,15 @@
 # fcm-to-ntfy-bridge 
-**FCM-to-ntfy Bridge** 是一个轻量级、可自托管的协议转换网关。它旨在拦截并解析标准的 Firebase Cloud Messaging (FCM) Legacy HTTP API 请求，并将其无缝转换为 [ntfy](https://ntfy.sh/) 推送消息。
 
-本项目专为“去 Google 化”的 Android 环境（如类原生 ROM、MicroG 替代方案、LSPosed 模块）设计，帮助开发者在不依赖 Google 私有服务器的前提下，实现低功耗、高可达性的统一推送网关。
+## 免责声明
+
+本项目与Google llc无关联，未获得其许可。"FCM"仅用于描述所兼容的公开消息格式。
+**FCM-to-ntfy Bridge** 是一个轻量级、可自托管的协议转换网关。它旨在拦截并解析某公开标准的Legacy HTTP API 请求，并将其无缝转换为 [ntfy](https://ntfy.sh/) 推送消息。
+
+本项目不包含、不分发、不依赖 Google Play Services 或 Firebase SDK 的任何专有二进制文件。协议解析层基于公开文档独立实现。
+
+## 项目简介
+
+本项目专为“去中心化推送环境”的 Android 环境（如类原生 ROM、MicroG 替代方案、LSPosed 模块）设计，帮助开发者在去中心化的前提下，实现低功耗、高可达性的统一推送网关。
 
 ## ✨ 核心特性
 
@@ -111,7 +119,7 @@ curl -X POST http://localhost:3000/fcm/send \
 }'
 ```
 
-预期响应（网关将返回标准 FCM Success JSON 以欺骗调用方）：
+预期响应（网关将返回兼容格式的响应以适配调用方）：
 
 ```json
 {
@@ -143,8 +151,6 @@ curl -X POST http://localhost:3000/fcm/send \
 3. 使用公共 ntfy 节点（ntfy.sh）时，请注意数据隐私。生产环境请务必使用 Docker 自建 ntfy 实例并开启 auth-default-access: deny-all。
 4. 本项目采用 MIT 协议开源，作者不对因使用本代码导致的任何数据丢失、封号或法律纠纷承担责任。
 
-## 致谢名单
+## 编写
 
-非常感谢以下人员对该项目的开发提供的支持:
-DeepSeek
-Qwen
+该项目使用AI进行主要编写
